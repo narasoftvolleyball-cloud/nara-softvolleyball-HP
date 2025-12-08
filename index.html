@@ -1,11 +1,80 @@
+<!-- index.html template -->
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>奈良ソフトバレーボール協会</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>奈良県ソフトバレーボール連盟</title>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>奈良ソフトバレーボール協会（仮）</h1>
-  <p>サイト準備中です。</p>
+<header class="site-header">
+<h1>奈良県ソフトバレーボール連盟</h1>
+</header>
+
+
+<nav class="global-nav">
+<ul>
+<li><a href="#">トップ</a></li>
+<li><a href="#">大会情報</a></li>
+<li><a href="#">チーム登録</a></li>
+<li><a href="#">資料ダウンロード</a></li>
+<li><a href="#">お問い合わせ</a></li>
+</ul>
+</nav>
+
+
+<main class="main-content">
+<section>
+<h2>お知らせ</h2>
+<p>ここに最新情報が入ります。</p>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<p>© 奈良県ソフトバレーボール連盟</p>
+</footer>
 </body>
 </html>
+
+
+
+
+/* ==================
+style.css (template)
+================== */
+
+
+body {
+margin: 0;
+font-family: sans-serif;
+background: #f7f7f7;
+}
+
+
+.site-header {
+background: #004aad;
+color: #fff;
+padding: 16px;
+text-align: center;
+}
+
+
+.global-nav ul {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+flex-wrap: wrap;
+background: #fff;
+border-bottom: 1px solid #ddd;
+}
+
+
+.global-nav li {
+flex: 1;
+}
+
+
+.global-nav a {
